@@ -2,12 +2,16 @@ import Image from "next/image";
 import foto from "../public/foto.jpg";
 import { projects } from "@/data/project";
 import ProjectCard from "./components/ProjectCard";
+import Skills from "./components/Skills";
+import Experiencia from "./components/Experience";
+import Contato from "./components/Contact";
+import Footer from "./components/Footer";
 
 export default function Home() {
   return (
     <>
     <main className="flex items-center justify-around mt-15">
-      <div className="max-w-2xl space-y-6 mt-5 px-6 text-gray-900">
+      <div className="max-w-2xl space-y-6 mt-5 px-6 text-gray-800">
         <h3 className="text-sm uppercase tracking-[0.2em] text-indigo-500 font-black">
           DESENVOLVEDOR FULL BACK
         </h3>
@@ -29,7 +33,7 @@ export default function Home() {
       </div>
     </main>
 
-    <div className="mt-8 flex gap-4">
+    <div className="mt-8 flex gap-4 justify-center">
       <a href=""
       className="
       px-6 py-3
@@ -57,7 +61,7 @@ export default function Home() {
       </a>
     </div>
 
-    <main>
+    <main className="bg-mauve-900">
       <section className="max-w-6xl mx-auto px-6 py-16">
 
         <h2 className="text-3xl font-bold mb-10">
@@ -74,6 +78,22 @@ export default function Home() {
             />
           ))}
         </div>
+      </section>
+
+      <section className="max-w-5xl ml-25 mx-auto px-6">
+            <Skills />
+      </section>
+
+      <section className="max-w-5xl ml-25 mx-auto px-6">
+        <Experiencia />
+      </section>
+
+      <section>
+        <Contato />
+      </section>
+
+      <section>
+        <Footer />
       </section>
     </main>
     </>
