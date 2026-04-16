@@ -1,10 +1,9 @@
-
-
 export const projects = [
     {
         title:"Software Estoque",
         description: "Software de estoque com backend e frontend",
-        techs: ["Nestjs", "Nextjs", "typeORM", "Mysql"]
+        techs: ["Nestjs", "Nextjs", "typeORM", "Mysql"],
+        githubUrl: "https://github.com/thiagolalmeida10-rgb/frontend-estoque-api"
     },
     {
         title: "Calculadora",

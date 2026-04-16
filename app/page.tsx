@@ -75,6 +75,7 @@ export default function Home() {
             title={project.title}
             description={project.description}
             techs={project.techs}
+            githubUrl={project.githubUrl}
             />
           ))}
         </div>
