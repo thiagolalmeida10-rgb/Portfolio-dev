@@ -80,19 +80,19 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="max-w-5xl ml-25 mx-auto px-6">
+      <section className="max-w-5xl ml-25 mx-auto px-6" id="skills">
             <Skills />
       </section>
 
-      <section className="max-w-5xl ml-25 mx-auto px-6">
+      <section className="max-w-5xl ml-25 mx-auto px-6" id="experience">
         <Experiencia />
       </section>
 
-      <section>
+      <section id="contact">
         <Contato />
       </section>
 
-      <section>
+      <section id="footer">
         <Footer />
       </section>
     </main>
