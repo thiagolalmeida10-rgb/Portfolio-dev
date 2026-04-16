@@ -20,7 +20,7 @@ export default function ProjectCard({title, description, techs, githubUrl}: Proj
             <a href={githubUrl}
             target="_blank"
             className="text-lime-400 hover:underline">
-                <FaGithub size={25} />
+                <FaGithub size={25}/>
             </a>
         </div>
     )
