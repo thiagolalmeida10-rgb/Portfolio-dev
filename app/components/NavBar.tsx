@@ -11,25 +11,25 @@ export default function NavBar(){
 
                 <ul className="flex items-center gap-7 font-sans tracking-wide text-white">
                     <li>
-                        <Link href="#Projetos" className="hover:text-black transition-colors">
+                        <Link href="#projetos" className="hover:text-black transition-colors">
                             Projetos
                         </Link>
                     </li>
 
                     <li>
-                        <Link href="#Skills" className="hover:text-black transition-colors">
+                        <Link href="#skills" className="hover:text-black transition-colors">
                             Skills
                         </Link>
                     </li>
 
                     <li>
-                        <Link href="#Experiência" className="hover:text-black transition-colors">
+                        <Link href="#experience" className="hover:text-black transition-colors">
                             Experiência
                         </Link>
                     </li>
 
                     <li>
-                        <Link href="#Contato" className="hover:text-black transition-colors">
+                        <Link href="#contact" className="hover:text-black transition-colors">
                             Contato
                         </Link>
                     </li>
