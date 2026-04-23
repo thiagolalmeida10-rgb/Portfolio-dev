@@ -33,7 +33,7 @@ export default function Home() {
       </div>
     </main>
 
-    <div className="mt-8 flex gap-4 justify-center">
+    <div className="relative -top-5 mt-8 flex gap-4 justify-center">
       <a href=""
       className="
       px-6 py-3
